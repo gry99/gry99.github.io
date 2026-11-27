@@ -79,7 +79,7 @@ let view = {name:'home'};
 let run = null;
 const app = document.getElementById('app');
 function esc(s){ return String(s==null?'':s).replace(/&/g,'&amp;').replace(/</g,'&lt;');}
-function go(v){ view = v; run = null; render(); window.scrollTo(0,0);}
+function go(v){ view = v; render(); window.scrollTo(0,0);}
 function render(){
 if(view.name==='home') app.innerHTML = homeHTML();
 else if(view.name==='chapter') app.innerHTML = chapterHTML(view.i);
